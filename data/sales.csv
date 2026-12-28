@@ -1,0 +1,7 @@
+sale_id,product,quantity,price,sale_date
+1,Laptop,2,850,2026-12-01
+2,Mouse,5,25,2026-12-02
+3,Keyboard,3,-40,2026-12-03
+4,Monitor,1,230,invalid-date
+2,Mouse,5,25,2026-12-02
+5,Headset,,60,2026-12-04
